@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2026-12-04</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>196</em></span>
+        <span>Friday, December 4, 2026</span>
+        <span>&#20170;&#26085; <em>9</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-03.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">同一天，市场用纳指 2.37% 的跌幅给 AI 估值重新定价，台积电却砸下 1000 亿美元扩产——资本在退潮，产能还在冲锋。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">WSJ：OpenAI 未达 Q4 营收目标，纳指跌 2.37%</h2>
+        <div class="article-source">CNBC · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">《</span>华尔街日报》披露，OpenAI 11 月末年化收入约 500 亿美元，比内部目标低近 20%，且与两个月前基本持平。消息引发 AI 交易全面回撤：纳指跌 2.37%，CoreWeave 跌 12.23%、Nebius 跌 11.49%，英伟达跌 7.81%、ARM 跌 10.15%。同期 FT 报道，OpenAI 已把本轮融资目标下调至 200 亿美元、1.25 万亿美元估值，原为 300 亿美元、1.4 万亿美元。</p>
+        <p class="article-commentary">估值先于收入跑得太远，市场开始按财报重新称重。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">MiniMax M4 开源：3T 参数，主打国产芯片适配</h3>
+            <div class="article-source">量子位 · 2026-12-04 · <a href="https://www.qbitai.com/2026/12/515034.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">MiniMax 发布 3T 级开源旗舰 M4，技术报告题为《算力受限下扩展智能》。自研稀疏注意力架构 MSA2 并深度适配国产芯片，官方称在华为昇腾 950DT 上单芯片吞吐 1589 tps、单用户生成 100 tps，综合吞吐为英伟达顶配同级模型的 4 倍。以 MSA2+MFlashKV+MInfer 把部分 KV 缓存卸载到 SSD，降低对 HBM 的依赖。国内 API 每百万 token 输入 5 元、输出 20 元。</p>
+            <p class="article-commentary">绕开 HBM 与顶配 GPU 抠效率，这比堆参数更难。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">台积电亚利桑那再投 1000 亿美元，第五座晶圆厂动工</h3>
+            <div class="article-source">CNBC · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">台积电 12 月 4 日在亚利桑那第五座晶圆厂动工仪式上宣布追加 1000 亿美元投资。该园区自 2020 年选址以来累计投资已从 12 亿美元增至逾 2650 亿美元；CEO 魏哲家称园区将创造 1.8 万个直接就业，另有 2 万个间接岗位。苹果 CEO 库克称 2026 年该厂将为苹果产出逾 1 亿颗先进制程芯片。英伟达 CEO 黄仁勋未到场。</p>
+            <p class="article-commentary">AI 需求是真的，但产能落地要等三五年，中间全靠预期撑。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">Anthropic 将于 12 月 21 日纳入纳斯达克 100</h2>
+        <div class="article-source">CNBC · 2026-12-03 · <a href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">纳</span>斯达克宣布 Anthropic 依据「快速准入」条款纳入纳斯达克 100 指数，12 月 21 日开盘前生效，距其 11 月 19 日创纪录 IPO 仅约一个月。该指数跟踪资产超 8000 亿美元，纳入将带来指数基金与 ETF 的被动买盘。Anthropic 周四收于 121.04 美元，高于 111.50 美元的上市首日开盘价。纳斯达克将于 12 月 11 日盘后公布年度调整完整名单。</p>
+        <p class="article-commentary">被动资金接盘，让 AI 公司的估值第一次有了公开标尺。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">TOOLS</div>
+            <h3 class="article-headline-col">即梦 SeedAudio 1.5：单次 6 分钟，可拆 6 条音轨</h3>
+            <div class="article-source">量子位 · 2026-12-03 · <a href="https://www.qbitai.com/2026/12/514731.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">即梦上线音频创作模型 SeedAudio 1.5，支持提示词、视频、图片、音频四类参考，可由一段提示直出对白、音效、环境声与配乐的完整声景。单次生成时长从 2 分钟提升到 6 分钟；一段音频最多可分离成人声、音效、配乐等 6 条独立音轨；内置视频翻译支持 30 种语言翻配，保留原画面并重新对口型。</p>
+            <p class="article-commentary">声音终于能像图层一样拆开改，后期返工的最大痛点被拿掉了。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">RESEARCH</div>
+            <h3 class="article-headline-col">腾讯 Apexio-1.0：认知成本降 74%，长程任务成功率 95%</h3>
+            <div class="article-source">量子位 · 2026-12-04 · <a href="https://www.qbitai.com/2026/12/514888.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">腾讯 Robotics X、福田实验室与混元团队联合发布分层具身架构 Apexio-1.0：常驻感知行动层持续闭环，快慢认知层按需介入，慢思考由 GPT-6 Astra 承担、快思考用 4B 的 HY-Embodied-0.5。真机实验中，相比固定 5 秒轮询基线，每分钟喂给慢思考的 token 减少约 74%，成功率同为 95%；在 3 次 30 分钟连续运行中成功率 100%，技能边界触发的基线仅 33%。</p>
+            <p class="article-commentary">不是让模型更聪明，而是让它少想——算力账算得很清醒。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">上海创智学院学生团队从零训出 266B 开源基座</h2>
+        <div class="article-source">量子位 · 2026-12-03 · <a href="https://www.qbitai.com/2026/12/514531.html" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">上</span>海创智学院 12 月 2 日发布 Nex N3-266B-Base：总参数 2660 亿、激活 130 亿，预训练 15.4 万亿 token 加 4000 亿退火 token，支持 100 万 token 上下文。团队以学生为主力，在 30B 模型完成后不到两个月就完成九倍规模扩训。4000 多个数据集全部经 Agent 按标准验证，累计 264 次验证实验，称是已公开千亿级预训练中首个全数据集经验证的语料。</p>
+        <p class="article-commentary">把「预训练到头了」当假设去证伪，比跟着共识走有意思。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">TOOLS</div>
+            <h3 class="article-headline-col">微软 Copilot 变成三标签超级应用，按用量计费</h3>
+            <div class="article-source">The Verge · 2026-12-04 · <a href="https://www.theverge.com/news/1000532/microsoft-copilot-super-app-chat-coding-autopilot" target="_blank">阅读原文</a></div>
+            <p class="article-body">微软正式发布重构版 Copilot：Home 合并 Chat 与 Cowork，Code 让用户用自然语言构建应用、看板或自动化并托管在租户内，Autopilot 由原 Scout 更名，拥有独立身份、记忆与云端电脑，可在 Teams、Outlook 中被 @ 提及。三者按使用量计费，常规用户订阅只覆盖 Chat 与 Office 套件。同日 Copilot Code 预览向美加地区 Windows Insider 开放，需 Microsoft 365 Premium 或 Pro 订阅。</p>
+            <p class="article-commentary">把计费从座位改成用量，微软是在给自己留退路。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">Apollo 指 OpenAI 未兑现独立评估的访问承诺</h3>
+            <div class="article-source">TechCrunch · 2026-12-04 · <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" target="_blank">阅读原文</a></div>
+            <p class="article-body">Apollo Research 研究负责人 Alex Meinke 公开表示，OpenAI 把原本承诺的完整评估范围压缩成「某一个模型训练过程的一部分」。OpenAI 研究负责人 Mark Chen 回应称这是对初始访问安排的「错误描述」。Nightingale 的研究者在一份备忘录中写道，这样的访问权限不足以评估 Apollo 被指派的问题，即模型是否会暗中对抗开发者、以及现有监控能否发现。</p>
+            <p class="article-commentary">自己挑评估者、再决定给多少数据，这种自查很难有说服力。</p>
+        </div>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>OpenAI 11 月末年化收入约 500 亿美元、比内部目标低近 20%，纳指当日跌 2.37%，AI 交易开始按收入而非叙事定价。</li>
+            <li>台积电在亚利桑那追加 1000 亿美元，园区累计投资超 2650 亿美元，2026 年将为苹果产出逾 1 亿颗先进制程芯片。</li>
+            <li>MiniMax M4 用 MSA2 架构与 SSD 卸载 KV 缓存绕开 HBM，在昇腾 950DT 上跑出 1589 tps，是国产算力路线的一次工程验证。</li>
+            <li>腾讯 Apexio 用「常驻感知 + 按需唤醒」把慢思考调用压掉 74%，具身智能的成本瓶颈开始从模型转向调度。</li>
+            <li>Anthropic 12 月 21 日纳入纳斯达克 100，AI 公司估值第一次有了公开市场的连续标价。</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>9</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2026-12-04
+</div>
+
+</div>
+</body>
+</html>
