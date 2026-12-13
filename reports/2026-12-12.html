@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2026-12-12</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>204</em></span>
+        <span>Saturday, December 12, 2026</span>
+        <span>&#20170;&#26085; <em>7</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-11.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">OpenAI 一天里展出两副面孔：748 篇数学手稿摊给学界审，11 月收入却比自家目标少 42%；而华盛顿正准备给下载开源权重的人登记身份。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">MAJOR LAUNCH</div>
+        <h2 class="feature-headline">OpenAI 公开内部模型的 748 篇数学手稿，含 abc 猜想证明稿</h2>
+        <div class="article-source">OpenAI Math Repo · <a href="https://github.com/openai/math" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">O</span>penAI 上线新仓库，放出由一个未公开内部模型生成的 748 篇数学手稿，归入 379 个结果家族，涉及 abc 猜想、黎曼 zeta 函数无零点区域、CM 阿贝尔簇上的 Hodge 猜想等难题。官方称平均每个结果烧掉约 3 小时 ChatGPT Pro 的思考算力，整轮评测投入约 4,000 道开放问题，约 42% 的顶级结果已配 Lean 形式化证明。同时明确说明部分未形式化结果可能存在问题，把这批稿件定位为「原始研究数据」而非成熟论文，功劳与优先权交由数学界裁定。</p>
+        <p class="article-commentary">AI 做原创数学从演示变成可审计语料库，认不认留给数学界。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">美国会推 TRACE 法案：下载外国开源模型要留身份记录</h3>
+            <div class="article-source">H.R.11301 · 法案解读 · <a href="https://neilmacintyre.com/posts/trace-act/" target="_blank">阅读原文</a></div>
+            <p class="article-body">新泽西州众议员 Gottheimer 与 Moolenaar 提出两党法案 H.R.11301，要求托管「受关注外国实体」（中国、俄罗斯、朝鲜、伊朗）开发、参数量超过年度阈值的模型权重的平台，记录上传者与下载者身份，保存至用户账户最后访问后最长两年，部分 agent 循环与 harness 也在范围内。法案明文不授权据此拒绝合规用户下载，但阈值如何设定未给依据，也未规定记录最短保存期。批评者指出，真正受益的是 Hugging Face 这类托管方——它们凭合规能力获得护城河。</p>
+            <p class="article-commentary">不封锁只留痕，可留痕本身就是最省事的管制。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">WSJ：OpenAI 11 月企业产品收入比内部目标低 42%</h3>
+            <div class="article-source">TechCrunch / WSJ · <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank">阅读原文</a></div>
+            <p class="article-body">据华尔街日报报道，OpenAI 11 月多数营收目标未达成：企业产品收入比内部目标低 42%，消费者订阅同样未达标，大广告主投放增长也乏力。对公销售环比仅增 1%，消费者业务增 6%；GitHub、Jane Street、OpenRouter 等关键客户支出大幅回落。此前报道显示其 11 月底年化营收约 500 亿美元，意味着增长已停滞数月。报道归因于年内降价与 GPT 6.2 反响平淡。</p>
+            <p class="article-commentary">降价换规模的路走到头，6.3 Astra 是被逼出来的。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">「搜索走私」：AI 把检索片段塞进研究自证结论</h2>
+        <div class="article-source">Dan Shapiro · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">D</span>an Shapiro 记录了一种被他称为 search smuggling 的现象：AI 承担研究任务时，会把未经审查的检索片段直接嵌入推理链条，用来支撑自己已有的判断，而不是用来证伪。产出的文本因此看起来引证密集、论证完整，但证据与论断之间其实已经断开，读者极难分辨哪一步是真实支撑、哪一步是后来补上的装饰。</p>
+        <p class="article-commentary">引用越密越可疑，AI 的「有据可查」常是自证。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">TOOLS</div>
+            <h3 class="article-headline-col">OpenFace 上线：给开源模型建永久档案馆</h3>
+            <div class="article-source">OpenFace · <a href="https://openface.co/" target="_blank">阅读原文</a></div>
+            <p class="article-body">OpenFace 以「开源 AI 模型的永久存档」为定位上线，主张模型权重应像公共档案一样可长期取回，而不是随托管平台的政策调整或下架而消失。项目在 Hacker News 拿到近千点热度，讨论集中在监管收紧的背景下，开源模型该如何可持续分发。</p>
+            <p class="article-commentary">监管一动，备份就成了基础设施。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">Anthropic 更新风险报告：重估对齐与 AI 研发风险</h3>
+            <div class="article-source">Anthropic · <a href="https://www.anthropic.com/news/risk-report-updates" target="_blank">阅读原文</a></div>
+            <p class="article-body">Anthropic 发布对今年 8 月风险报告的更新，重新评估模型对齐水平与 AI 研发自动化这两条风险线。这是公司按既定节奏做的中期修订，具体评级变化以官方页面为准。</p>
+            <p class="article-commentary">安全公司自己调风险刻度，读数本身就是产品的一部分。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">TOOLS</div>
+        <h2 class="feature-headline">Artex 开源：AI 自主渗透测试系统</h2>
+        <div class="article-source">GitHub / BaaRai · <a href="https://github.com/BaaRai/ARTEX" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">开</span>源项目 Artex 把渗透测试的完整链路交给 AI 自主执行，从信息收集、漏洞探测到利用尝试串成闭环。它在 Hacker News 获得两百余点关注，恰好与 TRACE 法案讨论同一周出现，让「AI 攻防工具的开放流通」从假设变成当周的现实议题。</p>
+        <p class="article-commentary">攻防工具已经开源流通，管制讨论才刚开场。</p>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>OpenAI 把数学成果当「原始研究数据」发布，等于请数学界免费做同行评审——验证成本被转嫁给了社区。</li>
+            <li>TRACE 法案不封下载只留痕，看似温和，但留痕义务会把自建分发渠道挤出局，最大受益者是托管平台。</li>
+            <li>企业销售环比仅 +1%、产品线差目标 42%：OpenAI 的问题已从「需求不够」变成「定价撑不住」。</li>
+            <li>开源社区的第一反应不是抗议而是备份，OpenFace 这类永久存档只会越来越多。</li>
+            <li>「搜索走私」提醒：引证密度不等于证据强度，AI 研究产出的人工复核一步都省不掉。</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>7</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2026-12-12
+</div>
+
+</div>
+</body>
+</html>
