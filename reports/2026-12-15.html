@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2026-12-15</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>207</em></span>
+        <span>Tuesday, December 15, 2026</span>
+        <span>&#20170;&#26085; <em>10</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-14.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">12 月 14 日，OpenAI 和谷歌同一天把战火从「回答问题」烧到「替你动手」；DeepSeek 用英伟达 + 昇腾混训的开源模型继续压低定价。这一周的信号很清楚：模型差距在收窄，入口、算力与生态才是决胜点。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">MAJOR LAUNCH</div>
+        <h2 class="feature-headline">OpenAI 发布 Skydive：ChatGPT 用实时视频流「看着」你的 Mac 干活</h2>
+        <div class="article-source">OpenAI / 9to5Mac · 2026-12-14 · <a href="https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">当</span>地时间 12 月 14 日，OpenAI 在 ChatGPT macOS 桌面端推出 Skydive：把整块桌面的实时视频流持续喂给模型，语音也以音频 token 实时输入，不再靠反复截屏。官方称响应速度是旧版电脑操控的 17 倍（最快档 26 倍），OSWorld 2.1 单任务平均耗时从约 11 分钟降到约 2 分钟。由 GPT-6.1 Terra 驱动，首批开放给除欧洲经济区、英国、瑞士外的 Pro 用户及全球 Business Premium 用户，Windows 版在路上，额度与 ChatGPT、Codex 共用。</p>
+        <p class="article-commentary">截图改视频流，延迟一降，AI 操电脑才真正能用。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">谷歌把个人智能体免费了：Gemini Agent 在美加澳韩上线</h3>
+            <div class="article-source">Google / 财联社 · 2026-12-15 · <a href="https://www.cls.cn/detail/2562004" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 14 日，谷歌在 Gemini 应用里上线独立的 Agent 标签页：一条对话贯穿所有任务，能从 Gmail 和日历生成晨间简报，代打电话比价、预约服务、盯价格并用 Google Pay 结账（仅美国）。Gemini Live 同步升级为可边聊边干活，任务在锁屏或挂断后继续跑，支持 70 多种语言。首批在美国、加拿大、澳大利亚、韩国免费开放，覆盖 Android、iOS、网页、macOS 和 Windows，明年初扩至更多国家。</p>
+            <p class="article-commentary">OpenAI 按小时卖速度，谷歌直接免费，拼的是生态厚度。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">DeepSeek 迭代 V4.1-Flash-1214：英伟达 + 昇腾 950DT 联合训练，权重照旧开源</h3>
+            <div class="article-source">DeepSeek / TechWeb · 2026-12-14 · <a href="http://finance.sina.cn/tech/2026-12-14/detail-inkecisc2910328.d.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 14 日，DeepSeek 将 Flash 系列更新到 V4.1-Flash-1214，网页端、App 与 API 同步切换，调用方式和价格不变。核心升级是 Computer Use 能力：授权后可在后台读屏、跨应用点击和输入，官方演示了选商品加购、筛岗位填表、用 Blender 建模再进 PS 做海报。基准上 Terminal Bench 4.1 从 38.9 升到 61.1，OSWorld V2.1 从 74.9 升到 83.3。官方称该版本由英伟达 GPU 与昇腾 950DT 联合训练，权重已在 Hugging Face、ModelScope 开源。</p>
+            <p class="article-commentary">国产卡真进了训练链路，同价加量才是开源模型该有的打法。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">MIT 数学家独立核验 OpenAI 数学手稿：41 份 Lean 证明通过机检</h2>
+        <div class="article-source">Nature / 科学网 · 2026-12-14 · <a href="https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">O</span>penAI 12 月 12 日在 GitHub 公开 12 篇数学研究手稿，涉及扩展黎曼猜想、abc 猜想与 Schanuel 猜想等难题，称出自一款尚未公开的内部模型。12 月 14 日，MIT 数学家 Andrew Sutherland 在个人主页公布核验结果：Alpöge 提供的 41 份证明、共 1457 万行 Lean 形式化代码通过了全部机器检查。他同时提醒，机器检查无法确认形式化命题是否准确对应手稿中的主张，也不能替代同行评审。</p>
+        <p class="article-commentary">AI 开始给数学家递证明，但署名权和评审权还轮不到模型。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">TOOLS</div>
+            <h3 class="article-headline-col">苹果推送 27.3：Siri AI 扩容并上线繁体中文，国行 Apple 智能首批功能落地</h3>
+            <div class="article-source">Apple Newsroom / 观察者网 · 2026-12-15 · <a href="https://www.apple.com/tw/newsroom/2026/12/siri-ai-is-available-today/" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 14–15 日，苹果随 iOS、iPadOS、macOS 27.3 更新扩大 Siri AI 能力：可在日历、信息、邮件、Safari、照片、备忘录、地图等应用内执行多步骤操作，Siri 模式进入 iPad 相机，并新增繁体中文、越南语等语言支持。官方称新一代 Apple 基础模型由 Apple 与 Google 合作、借助 Gemini 技术定制。同一天 Apple 智能首批核心功能在中国大陆上线，但基于 Gemini 重构的新 Siri 及 Genmoji 增强等暂未开放。</p>
+            <p class="article-commentary">姗姗来迟，还要靠 Gemini 撑场，苹果 AI 终于走出 PPT。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">Anthropic 的 Claude Duet 结束预览，向 150 多个国家和地区开放</h3>
+            <div class="article-source">Anthropic / 三易生活 · 2026-12-13 · <a href="https://c.m.163.com/news/a/LE23D6BO0511BE1V.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 13 日，Anthropic 宣布主动式工作智能体 Claude Duet 结束预览、取消等候名单，向全球 150 多个国家和地区开放。Claude Pro、Max、Ultra 及 Team 订阅用户无需额外付费，企业版仍走销售团队。它以独立应用形式提供 iOS、Android、Mac 和网页端，默认搭载 Claude Opus 5.5，配有独立云端电脑与浏览器环境，接入邮箱、日历和 Slack 后能主动推送晨间工作简报、推进任务，并可与 Claude Code 联动。</p>
+            <p class="article-commentary">同周三家的个人 Agent 开卷，现在拼的是谁家云端电脑更便宜。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">Perplexity 新一轮融资估值 350 亿美元，英伟达「大力支持」</h2>
+        <div class="article-source">Bloomberg / 财中社 · 2026-12-15 · <a href="https://finance.eastmoney.com/a/202612153955328231.html" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">1</span>2 月 14 日，Perplexity CEO Aravind Srinivas 在领英发文称，公司完成新一轮融资，投后估值达 350 亿美元，并获得英伟达「大力支持」，但未披露融资金额。上一轮为 2025 年 9 月的 2 亿美元、200 亿美元估值。同步披露的经营数据是：企业业务已占总营收 48%，服务 52 家财富 100 强；今年累计处理超 1000 万亿 token，其中 74% 来自 Computer 与 Teammates 的智能体任务。</p>
+        <p class="article-commentary">搜索故事讲不通，Perplexity 靠企业智能体换来 350 亿估值。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">英伟达改卖为租：海外区域云厂商不再拥有 GPU 所有权</h3>
+            <div class="article-source">Reuters / DIGITIMES · 2026-12-15 · <a href="https://www.digitimes.com/news/a20261215PD208/nvidia-chips-cloud-hardware-policy-technology.html" target="_blank">阅读原文</a></div>
+            <p class="article-body">黄仁勋宣布，面向海外区域云服务商，英伟达不再直接出售 AI 服务器，而是出租整机并在使用寿命期间保留所有权，首个落地平台是已量产的 Vera Rubin。云厂商无法转售不属于自己的设备，还需披露终端用户、取得出口许可，并接受定期现场检查与芯片身份核验。分析师指出，这一转向让英伟达从一次性销售变为经常性收入，但也背上折旧、维护与客户违约的风险。</p>
+            <p class="article-commentary">为了盯住芯片流向，把卖硬件改成收租，风险自己扛。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">中央财办解读中央经济工作会议：纵深推进「人工智能+」行动</h3>
+            <div class="article-source">中国经济网 · 2026-12-15 · <a href="http://adimg.ce.cn/cysc/newmain/yc/jsxw/202612/t20261215_3330512.shtml" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 14 日，中央财办有关负责同志在解读 2026 年中央经济工作会议精神时表示，要坚持技术惠民、科技向善，推动人工智能赋能千行百业；一手夯实算力、数据、模型等基础底座，纵深推进「人工智能+」行动并拓展国际合作，一手加强人工智能治理，减缓 AI 对就业收入的影响。文中还提到，今年已出台《人工智能科技伦理审查与服务办法（试行）》《智能体规范应用与创新发展实施意见》等文件。</p>
+            <p class="article-commentary">一手推落地、一手算就业成本，政策开始给 AI 算总账。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">正行创新联合清华、无问芯穹开源具身模型 Lento 1.0，决策时延压到亚秒</h2>
+        <div class="article-source">新京报贝壳财经 · 2026-12-15 · <a href="http://news.qq.com/rain/a/20261215A09IEN00" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">1</span>2 月 15 日，正行创新（Striding AI）联合清华大学、无问芯穹开源新一代实时具身 System 2 模型 Lento 1.0 及推理基础设施 RUAInfer。官方称它把从场景理解、任务规划到运动控制的端到端闭环决策压到亚秒级：单卡仿真中位时延 0.57 秒，真实机械臂 0.89 秒，较闭源旗舰 GPT-6 Astra 分别提速 18.1 倍和 12.5 倍。</p>
+        <p class="article-commentary">具身智能卡在反应慢，先把时延打下来，比多考几分更值钱。</p>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>个人 Agent 三国杀同日开卷：OpenAI Skydive 按额度卖速度、谷歌 Gemini Agent 免费换入口、Anthropic Claude Duet 全球开放。</li>
+            <li>DeepSeek V4.1-Flash-1214 用英伟达 + 昇腾 950DT 联合训练并开源权重，Terminal Bench 4.1 从 38.9 跳到 61.1。</li>
+            <li>OpenAI 12 篇数学手稿里 41 份证明已通过 MIT 数学家的 Lean 机器检查，但同行评审与命题忠实性仍未过关。</li>
+            <li>资本继续押企业智能体：Perplexity 估值 350 亿美元，英伟达「大力支持」，企业业务已占总营收 48%。</li>
+            <li>英伟达对海外区域云改为「只租不卖」，出口管制正从芯片流向转向算力访问与终端用户。</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>10</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2026-12-15
+</div>
+
+</div>
+</body>
+</html>
