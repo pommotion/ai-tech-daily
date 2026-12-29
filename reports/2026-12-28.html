@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2026-12-28</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>220</em></span>
+        <span>Monday, December 28, 2026</span>
+        <span>&#20170;&#26085; <em>10</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-27.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">年末的 AI 新闻被「规则」占据：中国把人工智能立法摆上全国人大常委会的桌面，美国把芯片出口管制送进法典；模型公司则一边在法庭上解释安全标准，一边面对财报与 IPO 的追问。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">POLICY</div>
+        <h2 class="feature-headline">中国《人工智能法（草案）》提请全国人大常委会初次审议</h2>
+        <div class="article-source">路透社 · 2026-12-28 · <a href="https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">1</span>2 月 28 日，人工智能法草案提请十四届全国人大常委会第二十六次会议初次审议，新华社报道了这一消息。据多家媒体报道，草案从发展、治理和国际合作等方面作出规定，定位为基础性、综合性立法，并强调构建覆盖全生命周期的安全体系。</p>
+        <p class="article-commentary">监管从部门规章升格为法律，模型全生命周期都要被纳入视野。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">特朗普不签《出口管制现代化法案》，但任其成为法律</h3>
+            <div class="article-source">BBC 中文 · 2026-12-28 · <a href="https://www.bbc.com/zhongwen/articles/cvj665w798g7o/simp" target="_blank">阅读原文</a></div>
+            <p class="article-body">特朗普 12 月 27 日在 Truth Social 表态，不会签署国会一致通过的《出口管制现代化法案》，但会允许其在没有签名的情况下生效成法。法案合并五项立法，限制向中国等对手国家出售半导体制造设备，并要求盟友采取对等的出口管制。</p>
+            <p class="article-commentary">不签字也拦不住：对华芯片收紧已是华盛顿的固定动作。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">七名研究员宣誓作证：OpenAI、Anthropic 为发新品压低安全标准</h3>
+            <div class="article-source">PYMNTS / 路透社 · 2026-12-28 · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/" target="_blank">阅读原文</a></div>
+            <p class="article-body">路透 12 月 28 日援引法庭文件称，七名现任或曾任 OpenAI、Anthropic 的研究员在宣誓陈述中表示，两家公司为推出新产品而降低了安全标准。这些陈述应州总检察长民事调查要求提交，源于罗德岛、肯塔基、新罕布什尔和新墨西哥四州本月对 OpenAI、Anthropic 及多家 AI 公司提起的诉讼。OpenAI CEO 阿尔特曼公开力挺被点名的对齐负责人 Mia Glaese，Anthropic 则否认指控。</p>
+            <p class="article-commentary">「安全优先」碰上发布排期，证词里全是让步的痕迹。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">SK 海力士启动 8 层 HBM4E 量产，与三星的供应竞争升级</h2>
+        <div class="article-source">路透社 · 2026-12-27 · <a href="https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">据</span>路透社 12 月 27 日报道，SK 海力士宣布已开始生产下一代 8 层 HBM4E 高带宽内存芯片。作为英伟达的存储供应商，SK 海力士希望在与三星电子的竞争中守住 AI 数据中心关键部件的份额。</p>
+        <p class="article-commentary">模型参数卷到头，真正的瓶颈又回到内存带宽上。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">摩尔线程拟发布 MTT S6000 等多款 AI 新品</h3>
+            <div class="article-source">全天候科技 · 2026-12-28 · <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkS1NucXBKNmF5ZlcwU184b2xWM29FSkcwSzdQVFZYTThtcGF2YkRNbmhlTHU3OThFcktrZ2tTUEoyNUJybFNSWG1n?oc=5" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 28 日，摩尔线程披露拟发布 MTT S6000 等多款面向 AI 大模型训练、推理场景的新产品，据多家媒体报道新品共四款 GPU。公司称目前正处于客户技术对接与订单需求沟通阶段。</p>
+            <p class="article-commentary">国产 GPU 补上「能卖出去」这一课，下一步拼的是软件生态。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">RESEARCH</div>
+            <h3 class="article-headline-col">Google DeepMind 为 Gemini 新模型加装「反密码破解」护栏</h3>
+            <div class="article-source">路透社 · 2026-12-27 · <a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/" target="_blank">阅读原文</a></div>
+            <p class="article-body">路透 12 月 27 日报道，Google DeepMind 表示已开始在其最新的 Gemini 模型 Carbon 和 Neon 上部署安全护栏，防止 Gemini 被用来破解被广泛使用的密码体系。</p>
+            <p class="article-commentary">AI 的密码学攻击力开始被厂商自己正视，护栏会先于监管落地。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">瑞士网络安全机构确认首批 AI 代理发起的网络攻击</h2>
+        <div class="article-source">Mexico Business News · 2026-12-28 · <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGVUNEVKZFp3OVg3N0RJdkIwUFJVOUpvbmtrTUlQa0prYWh4U2tCNFpieFdHRWQ2RzN4SGFGSW9xSTZSWFZSVXBCXzhoMGhrdDdDMDZvR1ktYTIyVFY1SjZqZUVxQXpudHAwZDFvTVVwdUt3QnBuLXhkOHZYZnBYT25uUzl5cURoTC1vYzRiT19zUnRBWENwa1F0OENnQlJxNnlpdlAxOEtSMHJJNmtF?oc=5" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">1</span>2 月 28 日报道称，瑞士联邦网络安全机构确认了首起由 AI 代理（AI agent）实施的网络攻击事件。</p>
+        <p class="article-commentary">AI 代理开始被写进攻击通报，防守方要面对一个新对手。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">OpenAI 传 Q4 营收未达内部目标，IPO 推迟至 2027 上半年</h3>
+            <div class="article-source">虎嗅 · 2026-12-28 · <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sc2sxdzBZbWwzeW9DdGkyLWpicENFVXVsYnV2Q2FlODZKd2xyXzRiRVpsMDZKNGIwU3dOLVZ5YVVyeXg5YXNtOXM5aUlTSDRTWWFBQQ?oc=5" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 28 日，虎嗅等媒体报道称，OpenAI 收入增速放缓至 3%，第四季度业绩未达内部目标，约 1.25 万亿美元估值下的 IPO 时间表被推迟到 2027 年上半年。</p>
+            <p class="article-commentary">万亿美元估值要靠收入兑现，增速跌到个位数时故事最难讲。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">TOOLS</div>
+            <h3 class="article-headline-col">Higgsfield 发布 Meta Muse Video 2：原生音频，可用图像/视频/音频作参考</h3>
+            <div class="article-source">PR Newswire · 2026-12-28 · <a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcERlUV9UYWhCS2o0MXk2VEdSWWQtTV81NnhtNWF0anNYWW1MRVAxNXFnT2tYYy1lalZVbkwtSEFuQjlFSWFvamRrRFk0UExZcTI4YXZHc0lGUmRHb1NwNTFLS3YxRDl6NDVWLUVyNFUtcmhCb3hzM2lDUm9QNmxCWFhkZFY3MjJQSkNkVXBzWWhzTlVuOC1Wa19UTXRBUDFmZ0R0bUZ0MzJCY0dMNjFoZzBvLS1fdUFhdVFhQ1A2VldwamRIM1VzZEUzTmxvZW5iUjBFcG04bHVCN3dqcm5pbzkxMTdHTTBXQ3JrMmhEWDlIeVREWXF0dg?oc=5" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 28 日，Higgsfield 发布 Meta Muse Video 2。该模型主打原生音频输出，并支持以图像、视频和音频作为参考素材来「导演」生成视频。</p>
+            <p class="article-commentary">视频模型从「能生成」走到「能被指挥」，创作者要重新学调度。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">TOOLS</div>
+        <h2 class="feature-headline">图灵量子发布 QuSlim 1.0：GLM-5.3 压缩后参数减 24.38%，推理成本降约 20%</h2>
+        <div class="article-source">凤凰网科技 · 2026-12-28 · <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE80alNWeV9xUW5PdFJBX2gzeHA0TklST3RlWnhsUEpfbEEzbGlYUnhObzVxSUcwMEhfOVJUdkJrcmlCdVFCUGU2Ry1tcWM?oc=5" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">图</span>灵量子 12 月 28 日发布 QuSlim 1.0，称以量子算法压缩 GLM-5.3 后参数量减少 24.38%、推理成本下降约 20%。公司还称该方案有助于提升现有 GPU 的算力利用效率。</p>
+        <p class="article-commentary">压缩是今年最务实的降本路径，难点在真实负载里能否站住。</p>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>中国《人工智能法（草案）》进入全国人大常委会初次审议，基础性 AI 立法起步。</li>
+            <li>特朗普拒签但放行《出口管制现代化法案》，对华半导体设备出口管制收紧。</li>
+            <li>七名研究员宣誓称 OpenAI、Anthropic 为发新品降低安全标准，四州诉讼继续发酵。</li>
+            <li>SK 海力士开始量产 8 层 HBM4E，摩尔线程拟发布 MTT S6000 等四款新品，算力供应链两端同时出牌。</li>
+            <li>OpenAI 传 Q4 营收未达内部目标、IPO 推迟至 2027 上半年；Higgsfield 与图灵量子同日发布新品。</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>10</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2026-12-28
+</div>
+
+</div>
+</body>
+</html>
