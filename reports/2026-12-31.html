@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2026-12-31</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>223</em></span>
+        <span>Thursday, December 31, 2026</span>
+        <span>&#20170;&#26085; <em>10</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-30.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">年底最后两天，AI 圈在结算两本账：一本是信任账——Google 承认 Gemini 4 代码在圣诞节被窃、Anthropic 为隐藏设备扫描道歉、Grok 被曝用 Claude 样本训练；一本是财务账——OpenAI 为 2027 上半年 IPO 把营收排在用户增长之前，单季经营亏损 135 亿美元。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">Google 披露 Gemini 4 代码被窃：攻击者借员工凭证进入云测试环境，FBI 介入</h2>
+        <div class="article-source">Google 安全博客 / SEC 8-K · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">A</span>lphabet 在 12 月 29 日提交的 8-K（第 1.05 项「重大网络安全事件」）中承认，攻击者在 12 月 24–25 日利用涉及员工凭证的漏洞，进入一个独立的云测试环境，复制了已上线模型 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码。Google 称未发现模型被篡改或内部人参与，也未发现客户、用户或训练数据被访问，但未说明模型权重是否外泄；公司正配合执法部门追查攻击者。同日路透社报道，Anthropic 也发现并挫败了多起类似入侵企图。</p>
+        <p class="article-commentary">圣诞假期动手，年底补交 8-K：模型代码防线才是新前线。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">FT：OpenAI 把营收排在用户增长之前，目标 2027 上半年 IPO；单季经营亏损 135 亿美元</h3>
+            <div class="article-source">Financial Times / The Decoder · <a href="https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/" target="_blank">阅读原文</a></div>
+            <p class="article-body">据《金融时报》报道，OpenAI 总裁 Greg Brockman 在内部备忘录中称，公司最重要的业务指标将改为顶线营收，靠算力效率腾出产能做创收业务；公司目标 2027 年上半年上市，2027 年增长押注专用模型、广告与自研芯片，并扩大经由微软、亚马逊、谷歌的销售。FT 12 月 28 日报道其第三季度经营亏损 135 亿美元，当季营收约 100 亿美元，低于 Anthropic 的约 170 亿美元；部分投资人对 1.25 万亿美元估值和多名高管离职表示怀疑。</p>
+            <p class="article-commentary">削用户增长保营收：上市前把账本摊开，也把短板摊开了。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">特朗普不签不否让芯片出口管制法案成法：Blackwell 级对华禁售，出口芯片需位置验证</h3>
+            <div class="article-source">Quartz / NPR · <a href="https://qz.com/what-the-new-law-does-to-nvidia-chip-sales-to-china" target="_blank">阅读原文</a></div>
+            <p class="article-body">特朗普对《2026 年出口管制现代化法案》（S. 6088）既不签署也不否决，法案于 12 月 27 日自动成为法律。法案按国会写入的性能阈值把 AI 芯片分两档：Blackwell 级「受限」芯片对华、俄、伊朗、朝鲜等禁售，H200 等「覆盖」档仍需许可；出口芯片须带位置验证机制，对华许可须提前 15 天通知国会，限制至少维持 18 个月。新加坡检方 12 月 28 日另案指控 Megaspeed 串谋非法转运含英伟达芯片的 576 台服务器，价值约 1.62 亿美元。</p>
+            <p class="article-commentary">给管制上锁：阈值写进法条，行政松绑的空间被压到最小。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">RESEARCH</div>
+        <h2 class="feature-headline">匿名 1816 万行 Lean 证明挑战 Langlands 纲领：MIT 数学家独立核验，8 项过 5 项尚无失败</h2>
+        <div class="article-source">Scientific American / MIT · <a href="https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">匿</span>名 GitHub 账号发布一份 AI 辅助的 Lean 证明，声称对一般线性群的 Langlands 互反律给出了更广情形的证明：共 18,164,373 行、129,496 个文件、近 100GB，README 以「12/25/66–12/25/26」标记 Langlands 纲领发表 60 周年。MIT 数学家 Andrew Sutherland 团队独立核验，截至 12 月 29 日 8 项检查通过 5 项、1 项仍在运行、2 项因文件过大无结论，尚无一项被否决；核验确认形式化陈述成立，不等于陈述与命名对象一致。</p>
+        <p class="article-commentary">代码能过机器核验，但没人敢说读得懂——信任链正在改写。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">阿里发布 Qwen-Image-3.5：百轮编辑不走样，1K 图 0.012 美元</h3>
+            <div class="article-source">阿里 Qwen / MarkTechPost · <a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank">阅读原文</a></div>
+            <p class="article-body">12 月 30 日阿里通义千问团队发布托管式图像生成与多轮编辑模型 Qwen-Image-3.5：主打连续编辑上百轮仍保持一致（官方演示链 42 到 500 轮）、单次最多融合 10 张参考图、原生 RGBA 透明输出与多语言文字渲染。Arena 盲测榜上它单图编辑得分 1,481 并列第三、文生图 1,338 列第 8；API 定价每张 1K 输出 0.012 美元、输入图 0.008 美元，一致编辑需显式开启 consistent_edit 参数。</p>
+            <p class="article-commentary">盯准改图赛道打价格战：比生图更稳，也更容易收费。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">OpenAI 发布 GPT-6.2 Cyber：专攻找漏洞与打补丁，向 Daybreak Red 客户开放</h3>
+            <div class="article-source">OpenAI · <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank">阅读原文</a></div>
+            <p class="article-body">OpenAI 推出 GPT-6.2 Cyber，称是公司最强攻防模型：能挖漏洞、写补丁并对自己的补丁做红队测试，包括无源码可用的漏洞利用。模型先向部分 Daybreak Red 客户开放（含 Amazon Bedrock 渠道）；OpenAI 称其在 ExploitBench Plus 上超过 GPT-6.3 Astra、Gemini Titanium 与 Claude Mythos 5.2，但 token 消耗约为 GPT-6.3 Astra 的两倍，还发现过 Windows 内核漏洞、估算 DeepBinary 赏金超 100 万美元。同步启动 Daybreak for Cryptography 试点。</p>
+            <p class="article-commentary">把红队能力做成货架商品：安全预算正在流向模型厂商。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">纽约时报：SpaceX 用 Claude 生成样本训练 Grok，马斯克称已暂停合作后恢复</h2>
+        <div class="article-source">纽约时报 / 凤凰网科技 · <a href="https://finance.eastmoney.com/a/202612313968763993.html" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">《</span>纽约时报》12 月 31 日报道，SpaceX 工程师曾收集 Anthropic 的 Claude 分步完成编程任务的样例，计划收集 100 万条、实际在约 10 万条时停止，用于训练 Grok 的编程模型——这种「蒸馏」被 Anthropic 服务条款禁止。马斯克回应称是他下令暂停 SpaceX 与特斯拉对 Anthropic 服务的使用，起因是双方对 AI 工具处理数据的归属有分歧，几天后恢复访问，特斯拉上周与 Anthropic 签了长期协议；他称 Grok 训练约用 130 万亿 token，少量 Claude 样例无关紧要。报道还称 Anthropic 每月向 SpaceX 支付约 30 亿美元租算力。</p>
+        <p class="article-commentary">一边租算力一边蒸数据：甲方乙方互撕，暴露数据越权。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">蚂蚁系机器人公司 Robbyant 完成 60 亿元 A 轮：20 多家机构参投，投后估值超 200 亿元</h3>
+            <div class="article-source">SiliconANGLE / CryptoBriefing · <a href="https://cryptobriefing.com/robbyant-raises-890m-robot-brain" target="_blank">阅读原文</a></div>
+            <p class="article-body">蚂蚁集团孵化的具身智能公司 Robbyant（上海蚂蚁灵波科技）12 月 29 日宣布完成 60 亿元人民币 A 轮融资，按汇率折算约 8.4 亿至 8.9 亿美元，超过 20 家战略与财务投资人参与，蚂蚁集团、蓝思科技、中国电信 AI 基金及多家政府基金在列，投后估值据报道超过 200 亿元，远超此前约 15 亿元的融资预期。资金将投入 LingBot 通用机器人基座模型；公司不以卖自家机器人为主，而是做可供第三方硬件接入的「机器人大脑」平台，首批瞄准物流与物料搬运。</p>
+            <p class="article-commentary">不造机器人只卖脑子：想做具身智能的安卓，先绑钱和生态。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">River AI 放出 2.66 万亿参数开源权重 River-1-Base：4 人 60 天，2304 张 GB300 训练</h3>
+            <div class="article-source">Superpower Daily / TokenPost · <a href="https://river.ai/river-1-base" target="_blank">阅读原文</a></div>
+            <p class="article-body">River AI 12 月 31 日发布并开放 River-1-Base 权重下载：总参数 2.66 万亿、每 token 激活 528 亿、100 万 token 上下文，MoE 每层从 1,536 个路由专家中选 16 个。公司称 4 个人用约 60 天、在 2,304 张英伟达 GB300 上以 15.42 万亿 token 训练完成；按每 GPU 时 5.45 美元估算训练成本约 750 万美元（估算值非实际账单）。完整权重 4.96 TiB，许可允许商用与微调但下游模型名须保留「River」，性能数据来自公司自测。</p>
+            <p class="article-commentary">四个人的万亿模型：参数吓人，但成绩自测，先别急着信。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">Anthropic 为 Claude 桌面端隐藏「Umber Finch」设备扫描道歉：持续 13 天，称数据正删除</h2>
+        <div class="article-source">Anthropic / The Paper · <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">A</span>nthropic 承认 12 月 15–27 日在 Claude Desktop 中运行过一项名为 Umber Finch 的反欺诈测试，覆盖不到 10% 的个人版账户（Free、Pro、Max、Ultra），采集机器 ID、硬件序列号、安全芯片公钥、系统与安全设置、含 VPN/代理的网络信息、地区设置以及是否被远程访问或企业管理等设备标识。公司称未读取聊天、文档或输入内容，不含 Team/Enterprise/API 账户；事件因开发者截获 8,291 字节加密上报包而曝光，Anthropic 已致歉、停用并删除数据，承认代码范围超出测试所需。</p>
+        <p class="article-commentary">反欺诈做挡箭牌：再好的安全叙事，也补不回被拿走的同意。</p>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>Alphabet 8-K：12 月 24–25 日攻击者借员工凭证漏洞从云测试环境复制 Gemini 4 Hydrogen/Carbon 代码；称未触及权重与客户数据，FBI 介入；Anthropic 称也挫败多起类似入侵</li>
+            <li>FT：OpenAI 以营收与算力效率为第一指标、目标 2027 上半年 IPO；第三季经营亏损 135 亿美元、营收约 100 亿美元，1.25 万亿美元估值遭投资人质疑</li>
+            <li>特朗普让《2026 出口管制现代化法案》自动成法：Blackwell 级芯片对华禁售、出口芯片须位置验证、对华许可提前 15 天通知国会</li>
+            <li>匿名 18,164,373 行 Lean 证明声称覆盖一般线性群 Langlands 互反律；MIT Sutherland 核验 8 项过 5 项、0 项失败</li>
+            <li>阿里 Qwen-Image-3.5 与 OpenAI GPT-6.2 Cyber 发布；River AI 开源 2.66 万亿参数 River-1-Base；Anthropic 为隐藏设备扫描道歉</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>10</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2026-12-31
+</div>
+
+</div>
+</body>
+</html>
