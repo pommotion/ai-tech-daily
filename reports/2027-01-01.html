@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TECH DAILY · 2027-01-01</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=EB+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e1d0; color: #1a1a1a; padding: 40px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            padding: 56px 64px 48px; box-shadow: 0 6px 40px rgba(0,0,0,0.13);
+        }
+        .masthead-top {
+            text-align: center; font-size: 10px; letter-spacing: 4px;
+            text-transform: uppercase; color: #6b6358; margin-bottom: 14px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; letter-spacing: 18px;
+            text-indent: 18px; text-align: center; line-height: 1.1; color: #1a1a1a;
+        }
+        .masthead-sub {
+            text-align: center; font-size: 12px; letter-spacing: 6px;
+            text-transform: uppercase; color: #6b6358; margin-top: 10px;
+        }
+        .masthead-double-line {
+            border-top: 4px double #2a2a2a; margin-top: 18px; padding-top: 12px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+            color: #6b6358; padding-bottom: 10px; border-bottom: 1px solid #c4b99a;
+        }
+        .masthead-info em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .nav-bar .nav-spacer { visibility: hidden; }
+        .lead-section {
+            margin-top: 32px; padding-bottom: 24px; border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-tag {
+            display: inline-block; background: #8b1a1a; color: #f5f0e6;
+            font-size: 10px; font-weight: 700; letter-spacing: 4px;
+            padding: 4px 12px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .lead-text {
+            font-size: 20px; font-style: italic; line-height: 1.55; color: #1a1a1a;
+            font-family: 'EB Garamond', 'Noto Serif SC', Georgia, serif;
+        }
+        .article { padding-top: 8px; }
+        .article-categories {
+            font-size: 10px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 6px;
+        }
+        .feature-headline {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px; font-weight: 900; line-height: 1.2; color: #1a1a1a; margin-bottom: 8px;
+        }
+        .article-headline-full {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 22px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-headline-col {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-size: 19px; font-weight: 700; line-height: 1.25; color: #1a1a1a; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a { color: #8b1a1a; text-decoration: none; }
+        .article-source a:hover { text-decoration: underline; }
+        .article-body {
+            font-size: 15px; line-height: 1.65; text-align: justify; color: #1a1a1a;
+        }
+        .article-body .dropcap {
+            float: left; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; color: #8b1a1a;
+            line-height: 0.85; margin: 6px 8px 0 0;
+        }
+        .article-commentary {
+            margin-top: 12px; padding-top: 10px; border-top: 1px dashed #c4b99a;
+            font-size: 13.5px; font-style: italic; color: #6b6358; line-height: 1.5;
+        }
+        .article-commentary::before { content: "\2726 "; color: #8b1a1a; font-style: normal; }
+        .full-width { margin-top: 28px; }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 28px;
+        }
+        .two-col .article:first-child {
+            padding-right: 28px; border-right: 1px solid #c4b99a;
+        }
+        .two-col .article:last-child { padding-left: 28px; }
+        .separator {
+            text-align: center; font-size: 16px; color: #8b1a1a;
+            letter-spacing: 8px; margin: 32px 0 4px;
+        }
+        .takeaways {
+            margin-top: 36px; padding-top: 24px; border-top: 2px solid #2a2a2a;
+        }
+        .takeaways-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px; font-weight: 900; letter-spacing: 4px;
+            text-transform: uppercase; color: #8b1a1a; margin-bottom: 14px;
+        }
+        .takeaways ul { list-style: none; }
+        .takeaways li {
+            font-size: 14.5px; line-height: 1.6; padding: 6px 0 6px 20px;
+            position: relative; border-bottom: 1px dotted #c4b99a;
+        }
+        .takeaways li:last-child { border-bottom: none; }
+        .takeaways li::before {
+            content: "\25B8"; position: absolute; left: 0; color: #8b1a1a; font-weight: 700;
+        }
+        .colophon {
+            margin-top: 36px; padding: 16px 0; border-top: 4px double #2a2a2a;
+            background: #eae3d4; text-align: center; font-size: 10px;
+            letter-spacing: 2px; text-transform: uppercase; color: #6b6358; line-height: 1.8;
+        }
+        .colophon em { font-style: normal; color: #8b1a1a; font-weight: 700; }
+        @media (max-width: 700px) {
+            .paper { padding: 32px 24px; }
+            .masthead-title { font-size: 40px; letter-spacing: 10px; text-indent: 10px; }
+            .lead-text { font-size: 17px; }
+            .feature-headline { font-size: 24px; }
+            .article-headline-full { font-size: 20px; }
+            .article-headline-col { font-size: 17px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .article:first-child {
+                padding-right: 0; border-right: none;
+                border-bottom: 2px solid #c4b99a; padding-bottom: 24px; margin-bottom: 24px;
+            }
+            .two-col .article:last-child { padding-left: 0; }
+            .masthead-info { flex-direction: column; gap: 4px; text-align: center; }
+        }
+    
+    </style>
+</head>
+<body>
+<div class="paper">
+
+<div class="masthead-top">An Independent Tech Publication &middot; Est. 2026</div>
+<div class="masthead-title">AI TECH DAILY</div>
+<div class="masthead-sub">AI &times; &#31185;&#25216; &middot; &#27599;&#26085;&#31934;&#36873;</div>
+
+<div class="masthead-double-line">
+    <div class="masthead-info">
+        <span>Vol. <em>224</em></span>
+        <span>Friday, January 1, 2027</span>
+        <span>&#20170;&#26085; <em>10</em> &#26465;&#31934;&#36873;</span>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <a href="/reports/2026-12-31.html">&larr; 前一日</a>
+    <a href="/">返回首页</a>
+    <span class="nav-spacer">后一日 &rarr;</span>
+</div>
+
+<div class="lead-section">
+    <div class="lead-tag">LEAD</div>
+    <p class="lead-text">2027 开年第一条：先立规矩，再谈追赶。中国《人工智能法》草案首读、美国多州 AI 新法同日生效；Grok 5 测试版把智能指数从 35 拉到 60，抬头一看还是第四名。</p>
+</div>
+
+    <div class="full-width article">
+        <div class="article-categories">POLICY</div>
+        <h2 class="feature-headline">中国《人工智能法》草案首读：为失控 AI 设罚则，极端情形可下令关停销毁</h2>
+        <div class="article-source">AP News · <a href="https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">草</span>案已提交全国人大常委会首读，并进入公开征求意见阶段（后续还要多轮审议）。文本要求 AI 服务提供者对「极端 AI 风险」负责——包括系统失控、自主逃逸与操纵人类，违规可被罚款；提出按「关键 AI」（跨行业、承担基础性作用的系统）由中央管控。布鲁金斯学会学者 Kyle Chan 指出，极端情况下政府可下令「关停或销毁 AI」。草案同时写明国家支持 AI 新模型、新业态的创新，并保留对其他国家「歧视性」AI 限制采取反制的条款。</p>
+        <p class="article-commentary">给失控的 AI 留一道关机键，不讨喜，但必要。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">MAJOR LAUNCH</div>
+            <h3 class="article-headline-col">SpaceXSI 开放 Grok 5 测试：智能指数 60 分，编程大涨、推理仍落后</h3>
+            <div class="article-source">The Decoder · <a href="https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/" target="_blank">阅读原文</a></div>
+            <p class="article-body">Grok 5 已开放 beta 申请（企业客户走客户经理）。Artificial Analysis 测得智能指数 60，比 Grok 4.7 高 25 分，仍低于 Claude Opus 5.6 的 65、落后 GPT-6.3 Astra 1 分。Terminal-Bench 4.1 任务通过率 68%（前代 25%），超过 GPT-6.3 Astra 的 66.2% 与 Gemini 4 Neon 的 65.2%，低于 Claude Opus 5.6 的 73.7%；HLE-Diamond 只有 60.2%，与榜首差 15.7 分。AA-Omniscience 幻觉率 6%。架构为循环 Transformer、1.8 万亿参数、训练 100 万亿 token。</p>
+            <p class="article-commentary">编程追到 68%，推理还差 15 分：追得凶，还没追平。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">Anthropic 承认把 Claude 聊天标题与位置数据误发 Sift 逾两年</h3>
+            <div class="article-source">The Verge / Anthropic · <a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank">阅读原文</a></div>
+            <p class="article-body">Anthropic 周五更新支持文档，称「无意中」把聊天、项目与 artifact 的标题发给反欺诈供应商 Sift，持续两年多；部分情形还包含手机位置数据，并承认「Sift 不需要这些数据，我们也不该发」。公司称已对所有用户修复、Sift 将删除相关数据，并将审计所有供应商的数据共享；此前数日刚撤下 Claude 桌面端采集设备信息的 Umber Finch 模块。</p>
+            <p class="article-commentary">做安全的招牌，被自己接连两次数据外流拆台。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">POLICY</div>
+        <h2 class="feature-headline">美国多州 2027 新法生效：加州管 AI 标注与数据中心，纽约 RAISE 法要求前沿模型交安全框架</h2>
+        <div class="article-source">The Verge · <a href="https://www.theverge.com/policy/1062472/new-tech-laws-2027" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">1</span> 月 1 日起一批州法生效：加州 AB 2713 与 AB 853 修订 AI 透明法，平台不得托管未做 AI 披露的内容；数据中心七法要求公开能耗与水耗、分摊电网升级成本；数字年龄保障法让系统提供年龄信号。纽约 RAISE 法要求前沿模型开发者发布安全框架、向总检察长报告重大安全事件，但力度较最初版本已明显削弱；纽约的儿童算法信息流限制 1 月 25 日才生效。另有州法限制 AI 聊天机器人与未成年人互动。</p>
+        <p class="article-commentary">联邦不动，50 个州各写各的：企业等来一张最碎的合规清单。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">Plaud 承认数据泄露：AI 录音笔用户可能暴露私人录音、转写与摘要</h3>
+            <div class="article-source">The Verge · <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank">阅读原文</a></div>
+            <p class="article-body">Plaud 宣布发生数据泄露，黑客「实际访问了数据」，可能拿到用户说过的话的录音、转写或 AI 摘要。公司称 12 月 15 日检测到网络安全事件，未披露受影响人数。Plaud 是 AI 录音笔头部品牌，称全球用户超 300 万、累计销售额可能超过 5 亿美元。</p>
+            <p class="article-commentary">录音上云，泄露的就不只是录音，还有你在场听到的一切。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">INDUSTRY</div>
+            <h3 class="article-headline-col">Nvidia 喂大的 neocloud 们，2027 年可能被留在半空</h3>
+            <div class="article-source">The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" target="_blank">阅读原文</a></div>
+            <p class="article-body">The Verge 梳理 neocloud（买 Nvidia 芯片再出租算力）的 2027 风险：Pitchbook 显示 Nvidia 投资了 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等多家公司；以 CoreWeave 为例，Nvidia 既是投资方，在其 IPO 时又是第四大客户，还曾在 IPO 濒临失败时出手兜底。</p>
+            <p class="article-commentary">卖铲子的给矿场放贷，租金一跌，坏账回到卖铲子的人身上。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">INDUSTRY</div>
+        <h2 class="feature-headline">Google Pixel 11 全系涨价，最高多花 350 美元：AI 抢内存，手机先买单</h2>
+        <div class="article-source">The Verge · <a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">G</span>oogle 上调 Pixel 11 全系价格：512GB 版从 1,019 涨到 1,099 美元；Pixel 11 Pro 256GB 从 1,099 涨到 1,199 美元，1TB 版涨 350 美元至 1,799 美元。The Verge 称这只是过去一年科技行业涨价潮的一部分——AI 需求正挤压内存与存储供应。</p>
+        <p class="article-commentary">AI 的账不会写在模型卡里，会写进手机的价签里。</p>
+    </div>
+
+    <div class="two-col">
+        <div class="article">
+            <div class="article-categories">RESEARCH</div>
+            <h3 class="article-headline-col">中国首个藏语大模型 DeepZang 升级 2.0：三大方言离线语音识别，1 月底正式发布</h3>
+            <div class="article-source">中国新闻网 · <a href="http://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml" target="_blank">阅读原文</a></div>
+            <p class="article-body">西藏觉罗数字称 DeepZang 已完成新一代 2.0 升级、计划 1 月底发布：首次推出卫藏、康巴、安多三大方言离线语音识别，无网络时主流手机单句藏汉互译约 0.15–0.2 秒；新版整合对话、翻译、拍照识字、文档翻译，配套 40 万级汉藏术语库，单次最多可处理约 267 万藏文词元。目前全渠道用户近 40 万，累计访问超 2.7 亿次、翻译超 4,700 万次、Token 调用超 250 亿次。</p>
+            <p class="article-commentary">让低资源语言先有模型可用，比多刷几个榜单分数实在。</p>
+        </div>
+        <div class="article">
+            <div class="article-categories">POLICY</div>
+            <h3 class="article-headline-col">五大 AI 掌门人 2 月 9 日到国会作证：Altman、Amodei、Pichai、扎克伯格、马斯克同台</h3>
+            <div class="article-source">The Verge / 美国众院能源与商业委员会 · <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos" target="_blank">阅读原文</a></div>
+            <p class="article-body">众议院能源与商业委员会新任主席 Frank Pallone 宣布 2 月 9 日举行 AI 听证，OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Google 的 Sundar Pichai、Meta 的 Mark Zuckerberg 与 Elon Musk 都将出席。Pallone 表示「美国民众希望国会为 AI 立规矩，我们准备交付有力、可执行的护栏」。</p>
+            <p class="article-commentary">名单很齐，真正的分量在于两党愿不愿意真的落笔。</p>
+        </div>
+    </div>
+
+    <div class="separator">&#8212; &#10026; &#8212;</div>
+
+    <div class="full-width article">
+        <div class="article-categories">TOOLS</div>
+        <h2 class="feature-headline">Claude 写出来的显卡驱动 Windfall：让 Apple Silicon Mac 接上 Nvidia 与 AMD 桌面显卡</h2>
+        <div class="article-source">The Verge / GitHub · <a href="https://github.com/geerlingguy/windfall" target="_blank">阅读原文</a></div>
+        <p class="article-body"><span class="dropcap">Y</span>ouTuber Jeff Geerling 发布 Windfall——The Verge 称这是一个由 Claude 写代码的 macOS Arm 显卡驱动，可让 Nvidia 与 AMD 桌面 GPU 接到 Apple Silicon Mac。它在 MacBook 与 Mac mini 上确实跑得起来，但不能休眠，且需要关闭系统完整性保护（SIP）或使用开发者账号。仓库兼容表显示 M4 Mac mini 已可跑 RX 580、RX 6700 XT、RTX A2000 等多张卡。</p>
+        <p class="article-commentary">AI 写驱动的尽头，是把苹果砌了十年的围墙拆一块。</p>
+    </div>
+
+    <div class="takeaways">
+        <div class="takeaways-title">Today's Takeaways</div>
+        <ul>
+            <li>中国《人工智能法》草案提交全国人大常委会首读：AI 提供者须为「失控、自主逃逸、操纵人类」等极端风险负责并可被罚款；「关键 AI」由中央管控，极端情形可被责令关停或销毁；草案同时支持新模型创新，并保留对外反制条款。</li>
+            <li>SpaceXSI 开放 Grok 5 beta：AA 智能指数 60（前代 35；Claude Opus 5.6 为 65、GPT-6.3 Astra 61、Gemini 4 Neon 59）；Terminal-Bench 4.1 通过率 68%，HLE-Diamond 60.2% 是明显短板，AA-Omniscience 幻觉率 6%。</li>
+            <li>Anthropic 承认把 Claude 聊天/项目标题与部分移动位置数据误发 Sift 两年多；此前刚撤下桌面端 Umber Finch 设备扫描模块，并宣布审计供应商数据共享。</li>
+            <li>2027 年 1 月 1 日多州新法生效：加州要求 AI 内容披露、数据中心披露能耗并分摊电网升级成本；纽约 RAISE 法要求前沿模型公司公开安全框架、向总检察长报告重大事故。</li>
+            <li>同日其他：Plaud 承认 AI 录音设备数据泄露；Google Pixel 11 全系涨价最高 350 美元（AI 挤压内存/存储）；DeepZang 2.0 藏语大模型完成升级、1 月底发布三方言离线语音识别。</li>
+        </ul>
+    </div>
+
+<div class="colophon">
+    &#20170;&#26085;&#31934;&#36873; <em>10</em> &#26465; &middot; web_search &#35206;&#30422;&#20013;&#33521;&#25991;&#26469;&#28304; &middot; &#30001; remio agent &#29983;&#25104; &middot; 2027-01-01
+</div>
+
+</div>
+</body>
+</html>
